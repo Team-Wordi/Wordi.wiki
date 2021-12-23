@@ -59,7 +59,7 @@ API 설계 원칙
 
 API 문서화 방식
 - Excel
-- Swagger
+- Postman
 
 직렬화 포맷
 - JSON
@@ -71,7 +71,7 @@ JSON key 네이밍 룰
 ### API 설계 원칙, 문서화 방식, 직렬화 포맷 선정 이유
 
 - `HTTP API`: 여기서 의미하는 HTTP API는 대중적으로 사용되는 REST API의 의미이다. 실제 REST API를 구현하기 위해서는 HATEOAS 원칙을 지켜야하기 때문에 HTTP API로도 충분하다고 판단되었다.
-- `Excel, Swagger`: 가장 익숙한 툴인 Excel을 선택하였다. 상시 업데이트를 위해 Google Sheets를 활용할 예정이다. 또한, 엑셀만으로 API를 명세하는 단점을 보완하고자 Swagger를 활용하고자 한다.
+- `Excel, Postman`: 가장 익숙한 툴인 Excel을 선택하였다. 상시 업데이트를 위해 Google Sheets를 활용할 예정이다. 작업 시에는 Excel을 활용할 예정이며, 프론트와 공유 시에는 Postman 문서화를 통해 공유할 예정이다.
 - `JSON`: 가장 익숙한 포맷이며, 타 직렬화 포맷에 비해 경량화되고, 가독성도 좋다. 결정적으로 협엽하는 프론트엔드 분도 JSON 포맷에 익숙한 점에서 선택하게 되었다.
 - `카멜 케이스`: Java 네이밍 컨벤션에 가장 적합하여 타 네이밍에 비해 사용하기 편리하며, 프론트 개발자와 상의 하에 결정하였다.
 
@@ -140,7 +140,6 @@ DB 접근 기술
 
 라이브러리
 - Lombok
-- Springfox Boot Starter
 - Bean Validation
 ```
 
@@ -152,7 +151,6 @@ DB 접근 기술
 - `QueryDSL`: JPA만으로는 다루기 힘든 동적 쿼리를 함께 다루고자 사용할 예정이다.
 - `gradle`: Java에 맞는 의존성 관리 도구이며, maven에 비해 관리가 쉽고, 가독성이 좋다고 판단. 결정적으로 가장 익숙한 의존성 관리 도구이다.
 - `Lombok`: 보다 편리한 어노테이션 관리를 하기 위함.
-- `Springfox Boot Starter`: Swagger를 통한 API 문서 관리, 테스트를 적용하기 위해 사용.
 - `Bean Validation`: 검증 처리를 가장 생산성 있게, 효율적으로 할 수 있다고 판단. 검증부를 DTO에서 처리하기 때문에 검증 로직을 제외한 클린코드를 만들 수 있다고 생각된다.
 
 
